@@ -1,5 +1,7 @@
-![diagramas-1](https://github.com/user-attachments/assets/e7713d90-c100-499b-91ef-72961d794cef)
-![diagramas-2](https://github.com/user-attachments/assets/0b0705f2-c73f-409a-b906-3dbdf701f86c)
+
+![diagrama casodeuso](https://github.com/user-attachments/assets/ff3a4606-8d5e-45c6-b2d2-7aa42e44729f)
+![diagrama attv](https://github.com/user-attachments/assets/71fce4f5-cb18-4b9b-874d-3743ec754ccf)
+
 
 ATORES:
 
