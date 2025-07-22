@@ -1,4 +1,4 @@
-<img width="683" height="911" alt="Diagramadeclasses" src="https://github.com/user-attachments/assets/aaa413e6-cb91-4737-a85b-32b1b1e48d10" />
+<img width="683" height="913" alt="DiagramaDeClasses (1)" src="https://github.com/user-attachments/assets/8991be21-9788-4874-bd2e-bb6ac6b689c5" />
 
 # Usuário
 Representa quem acessa o sistema. Contém dados de autenticação (nome, email, senha), o tipo de usuário (JOGADOR, OLHEIRO ou TECNICO) e a data de cadastro.
